@@ -9,7 +9,7 @@ Telegram Contact : @liveAdminPanel
 🔰🔰🔰🔰🔰🔰🔰🔰🔰🔰
 
 
-![description]([https://site.com/image.png](https://i.postimg.cc/vBT5wcVQ/1Cover-Desktop-2200x740-(2).jpg))
+![description](https://i.postimg.cc/vBT5wcVQ/1Cover-Desktop-2200x740-(2).jpg)
 
 CUSTOM PAID SCAMPAGES,
 LIVE ADMIN PANEL SCAMPAGES,
